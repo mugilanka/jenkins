@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Professional Website</title>
+
+<style>
+
+/* ================= GLOBAL STYLES ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    background:#f4f4f4;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    overflow:hidden;
+}
+
+h1,h2,h3{
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#007BFF;
+    color:#fff;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0056b3;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    background:#222;
+    color:#fff;
+    padding:15px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav .logo{
+    float:left;
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav ul{
+    float:right;
+    list-style:none;
+}
+
+nav ul li{
+    display:inline;
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:#fff;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00c3ff;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:20px;
+}
+
+/* ================= ABOUT ================= */
+
+#about{
+    padding:60px 0;
+    background:#fff;
+}
+
+.about-content{
+    display:flex;
+    gap:30px;
+}
+
+.about-content img{
+    width:40%;
+    border-radius:10px;
+}
+
+.about-content div{
+    width:60%;
+}
+
+/* ================= SERVICES ================= */
+
+#services{
+    padding:60px 0;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* ================= PORTFOLIO ================= */
+
+#portfolio{
+    padding:60px 0;
+    background:#fff;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* ================= TESTIMONIALS ================= */
+
+#testimonials{
+    padding:60px 0;
+}
+
+.testimonial{
+    background:#fff;
+    padding:20px;
+    border-left:5px solid #007BFF;
+    margin-bottom:20px;
+}
+
+/* ================= CONTACT ================= */
+
+#contact{
+    padding:60px 0;
+    background:#fff;
+}
+
+form input, form textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+form button{
+    border:none;
+    cursor:pointer;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+    .about-content{
+        flex-direction:column;
+    }
+
+    .about-content img,
+    .about-content div{
+        width:100%;
+    }
+
+    nav ul{
+        float:none;
+        text-align:center;
+        margin-top:10px;
+    }
+
+    nav .logo{
+        float:none;
+        text-align:center;
+        display:block;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<div class="container">
+    <div class="logo">MyWebsite</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+    <h1>Welcome to My Professional Website</h1>
+    <p>I design and develop modern responsive websites.</p>
+    <a href="#contact" class="btn">Hire Me</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+    <h2>About Me</h2>
+    <div class="about-content">
+        <img src="https://images.unsplash.com/photo-1502767089025-6572583495b4" alt="Profile">
+        <div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+            Nulla facilisi. Proin vel ligula nec leo bibendum volutpat.</p>
+            <p>Donec fermentum, velit id vehicula feugiat, 
+            nulla erat luctus purus, at dignissim elit magna vel erat.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="container">
+    <h2>My Services</h2>
+    <div class="services-grid">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Modern UI/UX design with responsive layouts.</p>
+        </div>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Frontend and backend development solutions.</p>
+        </div>
+        <div class="card">
+            <h3>SEO Optimization</h3>
+            <p>Improve your website ranking on search engines.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+<div class="container">
+    <h2>Portfolio</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <img src="https://images.unsplash.com/photo-1485217988980-11786ced9454">
+    </div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+<div class="container">
+    <h2>Testimonials</h2>
+    <div class="testimonial">
+        <p>"Excellent work and very professional!"</p>
+        <strong>- Client 1</strong>
+    </div>
+    <div class="testimonial">
+        <p>"Highly recommended developer."</p>
+        <strong>- Client 2</strong>
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 MyWebsite | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
